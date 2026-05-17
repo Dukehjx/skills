@@ -1,0 +1,4 @@
+interface:
+  display_name: "Query"
+  short_description: "Answer from wiki/ and optionally archive answers"
+  default_prompt: "Use $query to answer this question from my wiki/ knowledge base."

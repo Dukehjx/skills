@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lint"
+  short_description: "Health-check wiki/ links, index, raw refs, and drift"
+  default_prompt: "Use $lint to health-check my raw/ and wiki/ knowledge base."

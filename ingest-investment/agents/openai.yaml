@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ingest Investment"
+  short_description: "Curate author-first investment takeaways into a wiki."
+  default_prompt: "Use $ingest-investment to ingest investment article sources into the knowledge wiki while filtering reader noise, personal-life updates, and time-bound market numbers."

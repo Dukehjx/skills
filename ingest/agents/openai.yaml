@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ingest"
+  short_description: "Fetch sources into raw/ and compile them into wiki/"
+  default_prompt: "Use $ingest to fetch this source into raw/ and compile it into wiki/."
